@@ -1,0 +1,14 @@
+[
+  {
+    "scheme_id": 1,
+    "name": "Ayushman Bharat PM-JAY",
+    "official_url": "https://pmjay.gov.in/",
+    "verification_required": true
+  },
+  {
+    "scheme_id": 2,
+    "name": "Central Government Health Scheme (CGHS)",
+    "official_url": "https://cghs.gov.in/",
+    "verification_required": true
+  }
+]

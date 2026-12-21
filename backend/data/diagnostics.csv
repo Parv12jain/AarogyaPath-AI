@@ -1,0 +1,26 @@
+diagnostic_id,name,reference_cost,source_type
+1,CBC,1250,synthetic
+2,Blood glucose,1200,synthetic
+3,HbA1c,1900,synthetic
+4,Lipid profile,1850,synthetic
+5,Liver function,1350,synthetic
+6,Kidney function,1600,synthetic
+7,TSH,1150,synthetic
+8,Urine routine,750,synthetic
+9,ECG,2350,synthetic
+10,Echocardiogram,900,synthetic
+11,Chest X-ray,1950,synthetic
+12,Ultrasound abdomen,1350,synthetic
+13,CT head,3900,synthetic
+14,MRI brain,5100,synthetic
+15,Vitamin D,250,synthetic
+16,Vitamin B12,1150,synthetic
+17,Iron profile,1650,synthetic
+18,CRP,2400,synthetic
+19,ESR,1350,synthetic
+20,PT INR,1350,synthetic
+21,Electrolytes,2250,synthetic
+22,Blood group,2200,synthetic
+23,Pulmonary function,600,synthetic
+24,Creatinine,1700,synthetic
+25,Urea,250,synthetic

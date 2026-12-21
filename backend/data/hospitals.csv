@@ -1,0 +1,49 @@
+hospital_id,name,city,category,latitude,longitude,specialties,source_type
+1,Demo Sagar Facility 01,Sagar,government,23.851348,78.695051,Cardiology|Dentistry|ENT|Gastroenterology|General Surgery|Gynecology|Nephrology|Ophthalmology|Orthopedics|Physiotherapy|Urology,synthetic
+2,Demo Sagar Facility 02,Sagar,private,23.818553,78.712889,Cardiology|Dentistry|ENT|Gastroenterology|General Surgery|Gynecology|Nephrology|Ophthalmology|Orthopedics|Physiotherapy|Urology,synthetic
+3,Demo Sagar Facility 03,Sagar,trust,23.860082,78.753703,Cardiology|Dentistry|ENT|Gastroenterology|General Surgery|Gynecology|Nephrology|Ophthalmology|Orthopedics|Physiotherapy|Urology,synthetic
+4,Demo Sagar Facility 04,Sagar,government,23.874096,78.700624,Nephrology|Cardiology|Physiotherapy|Dentistry|Ophthalmology,synthetic
+5,Demo Sagar Facility 05,Sagar,private,23.814739,78.746982,Orthopedics|Gastroenterology|Urology|Nephrology|Dentistry,synthetic
+6,Demo Sagar Facility 06,Sagar,trust,23.834229,78.717837,Cardiology|ENT|Nephrology|Gynecology|Physiotherapy,synthetic
+7,Demo Sagar Facility 07,Sagar,government,23.807793,78.778949,Gynecology|Dentistry|Physiotherapy|Nephrology|Cardiology,synthetic
+8,Demo Sagar Facility 08,Sagar,private,23.826108,78.723756,General Surgery|Cardiology|Ophthalmology|Dentistry|Gastroenterology,synthetic
+9,Demo Sagar Facility 09,Sagar,trust,23.800892,78.719186,Urology|Physiotherapy|Gynecology|Gastroenterology|Orthopedics,synthetic
+10,Demo Sagar Facility 10,Sagar,government,23.80006,78.752314,General Surgery|Dentistry|Gastroenterology|Physiotherapy|Orthopedics,synthetic
+11,Demo Sagar Facility 11,Sagar,private,23.818818,78.750012,Gynecology|ENT|Urology|Orthopedics|Dentistry,synthetic
+12,Demo Sagar Facility 12,Sagar,trust,23.854116,78.755964,Urology|Dentistry|ENT|Gastroenterology|Physiotherapy,synthetic
+13,Demo Bhopal Facility 01,Bhopal,government,23.256503,77.391895,Cardiology|Dentistry|ENT|Gastroenterology|General Surgery|Gynecology|Nephrology|Ophthalmology|Orthopedics|Physiotherapy|Urology,synthetic
+14,Demo Bhopal Facility 02,Bhopal,private,23.298185,77.429535,Cardiology|Dentistry|ENT|Gastroenterology|General Surgery|Gynecology|Nephrology|Ophthalmology|Orthopedics|Physiotherapy|Urology,synthetic
+15,Demo Bhopal Facility 03,Bhopal,trust,23.234665,77.396785,Cardiology|Dentistry|ENT|Gastroenterology|General Surgery|Gynecology|Nephrology|Ophthalmology|Orthopedics|Physiotherapy|Urology,synthetic
+16,Demo Bhopal Facility 04,Bhopal,government,23.284048,77.372634,Cardiology|Gynecology|Nephrology|General Surgery|Urology,synthetic
+17,Demo Bhopal Facility 05,Bhopal,private,23.233888,77.452462,Gynecology|Gastroenterology|Ophthalmology|Nephrology|Urology,synthetic
+18,Demo Bhopal Facility 06,Bhopal,trust,23.256197,77.391439,Gastroenterology|Orthopedics|Physiotherapy|General Surgery|Gynecology,synthetic
+19,Demo Bhopal Facility 07,Bhopal,government,23.267513,77.448404,Nephrology|Gynecology|Gastroenterology|ENT|General Surgery,synthetic
+20,Demo Bhopal Facility 08,Bhopal,private,23.259316,77.43562,Dentistry|ENT|Physiotherapy|Nephrology|General Surgery,synthetic
+21,Demo Bhopal Facility 09,Bhopal,trust,23.220617,77.401946,Ophthalmology|Orthopedics|General Surgery|Cardiology|Gynecology,synthetic
+22,Demo Bhopal Facility 10,Bhopal,government,23.279765,77.428954,Orthopedics|General Surgery|Gynecology|Dentistry|ENT,synthetic
+23,Demo Bhopal Facility 11,Bhopal,private,23.254029,77.408435,General Surgery|Orthopedics|ENT|Dentistry|Nephrology,synthetic
+24,Demo Bhopal Facility 12,Bhopal,trust,23.271177,77.44335,Orthopedics|Physiotherapy|Gastroenterology|ENT|Ophthalmology,synthetic
+25,Demo Indore Facility 01,Indore,government,22.743226,75.861244,Cardiology|Dentistry|ENT|Gastroenterology|General Surgery|Gynecology|Nephrology|Ophthalmology|Orthopedics|Physiotherapy|Urology,synthetic
+26,Demo Indore Facility 02,Indore,private,22.744676,75.860432,Cardiology|Dentistry|ENT|Gastroenterology|General Surgery|Gynecology|Nephrology|Ophthalmology|Orthopedics|Physiotherapy|Urology,synthetic
+27,Demo Indore Facility 03,Indore,trust,22.674651,75.841874,Cardiology|Dentistry|ENT|Gastroenterology|General Surgery|Gynecology|Nephrology|Ophthalmology|Orthopedics|Physiotherapy|Urology,synthetic
+28,Demo Indore Facility 04,Indore,government,22.676353,75.896319,General Surgery|Gastroenterology|Cardiology|Physiotherapy|Urology,synthetic
+29,Demo Indore Facility 05,Indore,private,22.759825,75.820409,Ophthalmology|Dentistry|Orthopedics|ENT|Physiotherapy,synthetic
+30,Demo Indore Facility 06,Indore,trust,22.733978,75.897916,ENT|General Surgery|Orthopedics|Nephrology|Dentistry,synthetic
+31,Demo Indore Facility 07,Indore,government,22.758202,75.880674,Gastroenterology|General Surgery|Nephrology|Gynecology|Urology,synthetic
+32,Demo Indore Facility 08,Indore,private,22.755565,75.853334,Gastroenterology|Urology|Dentistry|Gynecology|Cardiology,synthetic
+33,Demo Indore Facility 09,Indore,trust,22.727548,75.83341,Gastroenterology|Cardiology|Dentistry|Physiotherapy|Orthopedics,synthetic
+34,Demo Indore Facility 10,Indore,government,22.680666,75.815527,Gynecology|Dentistry|Orthopedics|Gastroenterology|ENT,synthetic
+35,Demo Indore Facility 11,Indore,private,22.734808,75.831981,ENT|Physiotherapy|Ophthalmology|Gastroenterology|Nephrology,synthetic
+36,Demo Indore Facility 12,Indore,trust,22.717168,75.849335,Dentistry|Urology|Nephrology|Gynecology|Gastroenterology,synthetic
+37,Demo Jabalpur Facility 01,Jabalpur,government,23.173499,80.019145,Cardiology|Dentistry|ENT|Gastroenterology|General Surgery|Gynecology|Nephrology|Ophthalmology|Orthopedics|Physiotherapy|Urology,synthetic
+38,Demo Jabalpur Facility 02,Jabalpur,private,23.141375,80.000211,Cardiology|Dentistry|ENT|Gastroenterology|General Surgery|Gynecology|Nephrology|Ophthalmology|Orthopedics|Physiotherapy|Urology,synthetic
+39,Demo Jabalpur Facility 03,Jabalpur,trust,23.194656,79.946855,Cardiology|Dentistry|ENT|Gastroenterology|General Surgery|Gynecology|Nephrology|Ophthalmology|Orthopedics|Physiotherapy|Urology,synthetic
+40,Demo Jabalpur Facility 04,Jabalpur,government,23.202039,80.013453,Dentistry|Gastroenterology|Physiotherapy|Orthopedics|General Surgery,synthetic
+41,Demo Jabalpur Facility 05,Jabalpur,private,23.176875,79.979369,General Surgery|Ophthalmology|Gastroenterology|Dentistry|Orthopedics,synthetic
+42,Demo Jabalpur Facility 06,Jabalpur,trust,23.209222,80.018437,Dentistry|Cardiology|Orthopedics|Physiotherapy|Ophthalmology,synthetic
+43,Demo Jabalpur Facility 07,Jabalpur,government,23.219873,80.017783,ENT|Nephrology|Ophthalmology|Orthopedics|Dentistry,synthetic
+44,Demo Jabalpur Facility 08,Jabalpur,private,23.214319,80.02262,ENT|Nephrology|Cardiology|Physiotherapy|Urology,synthetic
+45,Demo Jabalpur Facility 09,Jabalpur,trust,23.219887,80.012062,General Surgery|Nephrology|Orthopedics|Ophthalmology|Dentistry,synthetic
+46,Demo Jabalpur Facility 10,Jabalpur,government,23.153591,79.960993,Cardiology|Physiotherapy|Orthopedics|Urology|Gynecology,synthetic
+47,Demo Jabalpur Facility 11,Jabalpur,private,23.164724,79.945913,Ophthalmology|Orthopedics|Physiotherapy|ENT|Cardiology,synthetic
+48,Demo Jabalpur Facility 12,Jabalpur,trust,23.22297,79.94861,ENT|Dentistry|Physiotherapy|Gastroenterology|Ophthalmology,synthetic

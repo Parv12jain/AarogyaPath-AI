@@ -1,0 +1,21 @@
+treatment_id,name,specialty,base_cost,stay_days,source_type
+1,Gallbladder surgery,General Surgery,25000,2,synthetic
+2,Appendectomy,General Surgery,22000,2,synthetic
+3,Hernia repair,General Surgery,24000,2,synthetic
+4,Cataract surgery,Ophthalmology,12000,0,synthetic
+5,Knee replacement,Orthopedics,110000,4,synthetic
+6,Hip replacement,Orthopedics,120000,4,synthetic
+7,Fracture fixation,Orthopedics,35000,3,synthetic
+8,Angioplasty,Cardiology,100000,3,synthetic
+9,Coronary angiography,Cardiology,18000,1,synthetic
+10,Dialysis session,Nephrology,2500,0,synthetic
+11,Kidney stone procedure,Urology,35000,2,synthetic
+12,TURP,Urology,40000,3,synthetic
+13,Endoscopy,Gastroenterology,4500,0,synthetic
+14,Colonoscopy,Gastroenterology,6500,0,synthetic
+15,Tonsillectomy,ENT,18000,1,synthetic
+16,Septoplasty,ENT,22000,1,synthetic
+17,Root canal,Dentistry,4500,0,synthetic
+18,Dental extraction,Dentistry,1500,0,synthetic
+19,Hysterectomy,Gynecology,45000,3,synthetic
+20,Physiotherapy session,Physiotherapy,600,0,synthetic

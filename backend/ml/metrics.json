@@ -1,0 +1,25 @@
+{
+    "baseline": {
+        "MAE": 8829.54056805282,
+        "RMSE": 13006.622647657647,
+        "R2": 0.9302144095736489
+    },
+    "xgboost": {
+        "MAE": 4603.37060546875,
+        "RMSE": 7569.1790836259115,
+        "R2": 0.9763661623001099
+    },
+    "prediction_interval": {
+        "target_coverage": 0.9,
+        "test_coverage": 0.9146666666666666,
+        "average_width": 19871.720703125,
+        "q_hat": 0.19603859477551808
+    },
+    "dataset": {
+        "total_records": 5000,
+        "training_records": 3500,
+        "calibration_records": 750,
+        "testing_records": 750,
+        "source_type": "synthetic"
+    }
+}
